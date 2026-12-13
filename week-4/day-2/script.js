@@ -9,9 +9,9 @@
 
 // First: replace this menu with YOUR truck's menu (keep the same shape).
 const menu = [
-  { name: "Taco", price: 4.5 },
-  { name: "Burrito", price: 9 },
-  { name: "Nachos", price: 6.25 },
+  { name: "Chicken and rice", price: 7.5 },
+  { name: "chicken alfredo", price: 9 },
+  { name: "cheeseburger", price: 6.25 },
 ];
 
 // getElementById finds ONE element by its id. Same job as querySelector("#card-area"),
@@ -27,6 +27,11 @@ card.textContent = "Today's special";          // 3. give it text
 area.appendChild(card);                        // 4. put it inside #card-area. Now you can see it.
 
 // YOUR TURN: make a second card that says your truck's name.
+const card2 = document.createElement("div");   // 1. make a new <div> (not on the page yet!)
+card2.className = "card p-3";                   // 2. give it Bootstrap classes
+card2.textContent = "Fey's Food Truck";          // 3. give it text
+area.appendChild(card2);                        // 4. put it inside #card-area. Now you can see it.
+
 // Change: card → card2 (4 places), and the text.
 
 
